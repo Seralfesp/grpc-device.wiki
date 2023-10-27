@@ -1,8 +1,8 @@
-# NI gRPC Device Getting Started Guide
+# NI gRPC Device Migration Guide
 
 ## Table of Contents
 
-- [NI gRPC Device Getting Started Guide](#ni-grpc-device-getting-started-guide)
+- [NI gRPC Device Migration Guide](#ni-grpc-device-migration-guide)
   - [Table of Contents](#table-of-contents)
   - [Introduction](#introduction)
     - [gRPC and Protocol Buffers](#grpc-and-protocol-buffers)
@@ -24,32 +24,9 @@
 
 ## Introduction
 
-The guide will use the following learning objectives to clearly define what the learner should know:
-
-- **High-level Learning Objective** – Create gRPC client with equivalent functionality of existing code module in the same language as existing code module.
-  - **Prerequisite Learning Objectives:**
-    - Create codebase in client language – Learners should be familiar with the programming language they hope to develop in.
-      - Understanding of code development environments/tools.
-      - Apply coding strategies to source language.
-  - **Learning Objectives:**
-    - **Pre-Development** – Learning objectives that pertain to actions that need to happen before development:
-      - Understand gRPC limitations (supported drivers, supported client languages).
-      - Identify function calls and types in source code modules.
-      - Identify supporting files and their usage in gRPC example code.
-      - Identify equivalent gRPC calls and types for source code module.
-      - Apply reference resource for understanding gRPC calls and types (C API).
-      - Create a local repository from [grpc-device](https://github.com/ni/grpc-device) for examples and documentation.
-      - Apply steps to bring up a gRPC development environment in client language.
-      - Evaluate feasibility of conversion to gRPC.
-    - **Development:**
-      - Create necessary supporting files for client language.
-      - Remember useful strategies for migrating source code modules to gRPC-clients.
-      - Create equivalent call in gRPC client.
-      - Create grpc-client codebase with equivalent functionality.
-
-The guide will cover the **Pre-Development Learning Objectives**. When a section corresponds to a learning objective, it will be called either at the beginning of the section and/or a reminder will be available at the end (of either a whole section or a specific paragraph corresponding to the learning objective) as well. The learner can use these learning objectives as milestones to check on whether they absorbed the knowledge or not.
-
 The purpose of this guide is to provide a path for gRPC adoption, and allow the use of [supported NI hardware driver APIs](https://github.com/ni/grpc-device/wiki/C-API-Documentation) in the same, [supported programming language](https://grpc.io/docs/languages/) as existing code modules with a gRPC client of equivalent functionality. This guide will assume that the learner is familiar with the programming language they hope to develop in.
+
+The guide will use learning objectives to clearly define what the learner should know. The objectives will be called out, when applicable, at the start and/or end of a section relating to the objective the section aims to cover. The learner can use these learning objectives as milestones to move forward on the guide. For example:
 
 **Learning objective**: Understand gRPC limitations (supported drivers, supported client languages).
 
@@ -266,7 +243,7 @@ NI's Device Server maintains a mapping of session names to session IDs.  If a na
 - Create equivalent call in gRPC client.
 - Create grpc-client codebase with equivalent functionality.
 
-In this section, we will look at how to modify [an existing example](https://github.com/ni/grpc-device/tree/main/examples) in order to use it as a baseline for your application needs.
+In this section, we will look at how to [setup up your gRPC client from scratch](#setting-up-your-grpc-client) and how to modify [an existing example](https://github.com/ni/grpc-device/tree/main/examples) in order to use it as a baseline for your application needs.
 
 Before getting started, make sure to cover the following pre-requisites:
 
